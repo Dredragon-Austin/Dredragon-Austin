@@ -1,35 +1,101 @@
+<!-- Warm Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:d4a373,100:faedcd&height=180&section=header&text=Hi%20there,%20I'm%20Dredragon%20👋&fontSize=36&fontColor=4a3525&animation=fadeIn&fontAlignY=38" width="100%" />
 
-<h1 align="center">Hi 👋, I'm Dredragon</h1>
-<h3 align="center">A passionate fullstack developer</h3>
+  <!-- Cozy Typing Subtitle -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3500&pause=1000&color=B07D62&center=true&vCenter=true&width=500&lines=A+passionate+fullstack+developer+☕;Building+a+chatting+system+base+💬;Exploring+Next.js+%26+Minecraft+Datapacks+🌱" alt="Typing SVG" />
+  </a>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=dredragon-austin&label=Profile%20views&color=0e75b6&style=flat" alt="dredragon-austin" /> </p>
+  <br/>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=dredragon-austin" alt="dredragon-austin" /></a> </p>
+  <!-- Profile Views & Email Badge -->
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=dredragon-austin&label=Cozy+Visitors&color=b07d62&style=for-the-badge" alt="Profile views" />
+    <a href="mailto:dredragonandaustin@gmail.com">
+      <img src="https://img.shields.io/badge/Say%20Hello-dredragonandaustin%40gmail.com-d4a373?style=for-the-badge&logo=gmail&logoColor=4a3525" alt="Email" />
+    </a>
+  </p>
+</div>
 
-- 🔭 I’m currently working on **a chatting system base**
+---
 
-- 🌱 I’m currently learning **Next JS**
+### 🪵 About Me
 
-- 👯 I’m looking to collaborate on **Cool and interesting project**
+Welcome to my corner of GitHub! Grab a warm drink and take a look around.
 
-- 🤝 I’m looking for help with **mc datapack**
+- 🔭 **Currently building:** A chatting system base
+- 🌱 **Currently learning:** Next.js
+- 👯 **Looking to collaborate on:** Cool, creative, and interesting projects
+- 🤝 **Looking for help with:** Minecraft datapacks
+- 💬 **Ask me about:** React, Python, C++, JavaScript, HTML/CSS, and Supabase
+- ⚡ **Fun fact:** I suck at math (thank goodness for computers)
 
-- 💬 Ask me about **react,python,c++,javascript,html,supabase,css**
+---
 
-- 📫 How to reach me **dredragonandaustin@gmail.com**
+### 🧰 My Cozy Tech Stack
 
-- ⚡ Fun fact **I am suck at math**
+<div align="center">
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+**Frontend & UI**  
+![React](https://img.shields.io/badge/React-4a3525?style=for-the-badge&logo=react&logoColor=faedcd)
+![Next.js](https://img.shields.io/badge/Next.js-4a3525?style=for-the-badge&logo=next.js&logoColor=faedcd)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4a3525?style=for-the-badge&logo=tailwind-css&logoColor=faedcd)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-4a3525?style=for-the-badge&logo=bootstrap&logoColor=faedcd)
+![HTML5](https://img.shields.io/badge/HTML5-4a3525?style=for-the-badge&logo=html5&logoColor=faedcd)
+![CSS3](https://img.shields.io/badge/CSS3-4a3525?style=for-the-badge&logo=css3&logoColor=faedcd)
+![Flutter](https://img.shields.io/badge/Flutter-4a3525?style=for-the-badge&logo=flutter&logoColor=faedcd)
+![Electron](https://img.shields.io/badge/Electron-4a3525?style=for-the-badge&logo=electron&logoColor=faedcd)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://cordova.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_cordova/apache_cordova-icon.svg" alt="apachecordova" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.electronjs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
+**Languages**  
+![JavaScript](https://img.shields.io/badge/JavaScript-6f4e37?style=for-the-badge&logo=javascript&logoColor=faedcd)
+![Python](https://img.shields.io/badge/Python-6f4e37?style=for-the-badge&logo=python&logoColor=faedcd)
+![C++](https://img.shields.io/badge/C++-6f4e37?style=for-the-badge&logo=cplusplus&logoColor=faedcd)
+![C](https://img.shields.io/badge/C-6f4e37?style=for-the-badge&logo=c&logoColor=faedcd)
+![PHP](https://img.shields.io/badge/PHP-6f4e37?style=for-the-badge&logo=php&logoColor=faedcd)
+![Bash](https://img.shields.io/badge/Bash-6f4e37?style=for-the-badge&logo=gnu-bash&logoColor=faedcd)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=dredragon-austin&show_icons=true&locale=en&layout=compact" alt="dredragon-austin" /></p>
+**Backend & Databases**  
+![Node.js](https://img.shields.io/badge/Node.js-8c6239?style=for-the-badge&logo=node.js&logoColor=faedcd)
+![Supabase](https://img.shields.io/badge/Supabase-8c6239?style=for-the-badge&logo=supabase&logoColor=faedcd)
+![Firebase](https://img.shields.io/badge/Firebase-8c6239?style=for-the-badge&logo=firebase&logoColor=faedcd)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-8c6239?style=for-the-badge&logo=postgresql&logoColor=faedcd)
+![MySQL](https://img.shields.io/badge/MySQL-8c6239?style=for-the-badge&logo=mysql&logoColor=faedcd)
+![MongoDB](https://img.shields.io/badge/MongoDB-8c6239?style=for-the-badge&logo=mongodb&logoColor=faedcd)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=dredragon-austin&show_icons=true&locale=en" alt="dredragon-austin" /></p>
+**Game Dev, Creative & DevOps**  
+![Unity](https://img.shields.io/badge/Unity-b07d62?style=for-the-badge&logo=unity&logoColor=faedcd)
+![Blender](https://img.shields.io/badge/Blender-b07d62?style=for-the-badge&logo=blender&logoColor=faedcd)
+![Photoshop](https://img.shields.io/badge/Photoshop-b07d62?style=for-the-badge&logo=adobe-photoshop&logoColor=faedcd)
+![Figma](https://img.shields.io/badge/Figma-b07d62?style=for-the-badge&logo=figma&logoColor=faedcd)
+![Arduino](https://img.shields.io/badge/Arduino-b07d62?style=for-the-badge&logo=arduino&logoColor=faedcd)
+![Docker](https://img.shields.io/badge/Docker-b07d62?style=for-the-badge&logo=docker&logoColor=faedcd)
+![Git](https://img.shields.io/badge/Git-b07d62?style=for-the-badge&logo=git&logoColor=faedcd)
+![Linux](https://img.shields.io/badge/Linux-b07d62?style=for-the-badge&logo=linux&logoColor=faedcd)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=dredragon-austin&" alt="dredragon-austin" /></p>
+</div>
 
+---
+
+### 🏆 Trophies & GitHub Stats
+
+<div align="center">
+  <!-- Trophies with Gruvbox warm theme -->
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img src="https://github-profile-trophy.vercel.app/?username=dredragon-austin&theme=gruvbox&no-frame=true&margin-w=10&column=6" alt="GitHub Trophies" />
+  </a>
+
+  <br/><br/>
+
+  <!-- Side-by-Side Stats & Top Languages -->
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=dredragon-austin&show_icons=true&theme=gruvbox&hide_border=true&bg_color=282828" alt="GitHub Stats" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs?username=dredragon-austin&layout=compact&theme=gruvbox&hide_border=true&bg_color=282828" alt="Top Languages" />
+
+  <br/><br/>
+
+  <!-- Streak Stats -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dredragon-austin&theme=gruvbox&hide_border=true&background=282828" alt="GitHub Streak" />
+</div>
+
+<!-- Warm Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:faedcd,100:d4a373&height=100&section=footer" width="100%" />
