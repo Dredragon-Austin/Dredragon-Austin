@@ -33,7 +33,7 @@ Welcome to my corner of GitHub! Grab a warm drink and take a look around.
 
 ---
 
-### 🧰 My Cozy Tech Stack
+### 🧰 My Tech Stack
 
 <div align="center">
 
